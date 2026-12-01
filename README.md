@@ -80,6 +80,9 @@ Also, target.position should be used to gets the position of the target from Tra
 ### W9
 1. https://docs.google.com/drawings/d/1-2IHIaQdiXLRiDRT_hTV2GmxWNk5YMZFsmzGb04frVw/edit
 
+### W10
+<img width="1102" height="1030" alt="image" src="https://github.com/user-attachments/assets/21cf1474-d341-4608-9198-b61185fa92e3" />
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
